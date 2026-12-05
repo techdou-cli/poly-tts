@@ -1,5 +1,18 @@
 # poly-tts — 多平台多后端语音合成 Skill
 
+<!-- techdou-show:begin -->
+
+![poly-tts — 在本地或云端把文字转成语音](.github/readme/techdou-show.webp)
+
+用同一个命令行入口调用 Qwen3-TTS、CosyVoice3 或 DashScope，把文本合成为 WAV。
+
+**可以这样问**
+
+> 用我电脑上已经配置好的本地后端，把这段中文讲稿合成 WAV 音频。
+
+<!-- techdou-show:end -->
+
+
 一个 Agent Skill：统一 CLI 入口 + 三个可切换的 TTS 后端（本地克隆 × 2、云端 × 1），Windows / macOS / Linux 通吃。
 
 > 仓库背景：本仓库起于 macOS 专用的 cosyvoice3-macos skill，现演进为多平台多后端的 poly-tts，仓库已随之更名为 `techdou/poly-tts`（旧地址自动重定向）。macOS CosyVoice3 路径保留原有实测验证，新增 Windows/Linux 的 Qwen3-TTS 本地后端与阿里云 DashScope 兜底后端。
